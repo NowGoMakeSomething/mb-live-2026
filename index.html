@@ -1,0 +1,1376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mindpower Breakthrough LIVE | June 4-6, 2026 | 3-Day Transformational Event</title>
+<meta name="description" content="Break the invisible mental barriers holding you back. Join Stéph & Shay for Mindpower Breakthrough LIVE — 3 days that will rewire how you think, perform, and lead. June 4-6, 2026.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,700&family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+/* ═══════════════════════════════════════════
+   VARIABLES & RESET
+   ═══════════════════════════════════════════ */
+:root {
+  --navy: #080c24;
+  --navy-mid: #0e1333;
+  --navy-light: #151b42;
+  --gold: #c9a84c;
+  --gold-light: #e0c872;
+  --gold-dark: #a8893a;
+  --gold-glow: rgba(201, 168, 76, 0.15);
+  --cream: #f8f5ef;
+  --white: #ffffff;
+  --text-light: rgba(255, 255, 255, 0.7);
+  --text-muted: rgba(255, 255, 255, 0.45);
+  --font-display: 'Cormorant Garamond', Georgia, serif;
+  --font-body: 'DM Sans', system-ui, sans-serif;
+}
+
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  font-family: var(--font-body);
+  color: var(--white);
+  background: var(--navy);
+  overflow-x: hidden;
+}
+
+a { text-decoration: none; color: inherit; }
+img { max-width: 100%; display: block; }
+ul { list-style: none; }
+
+/* ═══════════════════════════════════════════
+   UTILITY
+   ═══════════════════════════════════════════ */
+.container { max-width: 1140px; margin: 0 auto; padding: 0 24px; }
+.container--narrow { max-width: 800px; margin: 0 auto; padding: 0 24px; }
+.text-gold { color: var(--gold); }
+.text-muted { color: var(--text-muted); }
+
+/* ═══════════════════════════════════════════
+   GRAIN OVERLAY
+   ═══════════════════════════════════════════ */
+.grain { position: relative; }
+.grain::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  opacity: 0.035;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 512 512' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  background-size: 256px;
+  pointer-events: none;
+  z-index: 1;
+}
+.grain > * { position: relative; z-index: 2; }
+
+/* ═══════════════════════════════════════════
+   CTA BUTTON
+   ═══════════════════════════════════════════ */
+.cta {
+  display: inline-block;
+  background: linear-gradient(135deg, var(--gold) 0%, var(--gold-dark) 100%);
+  color: var(--navy);
+  font-family: var(--font-body);
+  font-weight: 700;
+  font-size: 1.05rem;
+  letter-spacing: 0.04em;
+  padding: 18px 44px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  overflow: hidden;
+}
+
+.cta::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, var(--gold-light) 0%, var(--gold) 100%);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.cta:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 40px rgba(201, 168, 76, 0.35);
+}
+.cta:hover::before { opacity: 1; }
+.cta span { position: relative; z-index: 1; }
+
+.cta--outline {
+  background: transparent;
+  border: 2px solid var(--gold);
+  color: var(--gold);
+}
+.cta--outline:hover {
+  background: var(--gold);
+  color: var(--navy);
+}
+.cta--outline::before { display: none; }
+
+/* ═══════════════════════════════════════════
+   SECTION LABEL
+   ═══════════════════════════════════════════ */
+.section-label {
+  font-family: var(--font-body);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 20px;
+}
+
+.section-heading {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(2rem, 5vw, 3.2rem);
+  line-height: 1.15;
+  margin-bottom: 24px;
+}
+
+/* ═══════════════════════════════════════════
+   ENTRANCE ANIMATIONS
+   ═══════════════════════════════════════════ */
+.reveal {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1),
+              transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+.reveal-delay-1 { transition-delay: 0.1s; }
+.reveal-delay-2 { transition-delay: 0.2s; }
+.reveal-delay-3 { transition-delay: 0.3s; }
+.reveal-delay-4 { transition-delay: 0.4s; }
+
+/* ═══════════════════════════════════════════
+   STICKY NAV
+   ═══════════════════════════════════════════ */
+.nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+  padding: 16px 0;
+  transition: all 0.4s ease;
+  background: transparent;
+}
+.nav.scrolled {
+  background: rgba(8, 12, 36, 0.95);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  padding: 10px 0;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.3);
+}
+.nav__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+.nav__logo {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.15rem;
+  letter-spacing: 0.06em;
+  color: var(--white);
+}
+.nav__logo b { color: var(--gold); }
+.nav__cta {
+  font-family: var(--font-body);
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  color: var(--navy);
+  background: var(--gold);
+  padding: 10px 24px;
+  transition: all 0.25s ease;
+}
+.nav__cta:hover {
+  background: var(--gold-light);
+  transform: translateY(-1px);
+}
+
+/* ═══════════════════════════════════════════
+   1. HERO
+   ═══════════════════════════════════════════ */
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 140px 24px 80px;
+  background:
+    radial-gradient(ellipse 80% 60% at 50% 30%, rgba(201, 168, 76, 0.06) 0%, transparent 70%),
+    radial-gradient(ellipse 50% 80% at 80% 80%, rgba(21, 27, 66, 0.8) 0%, transparent 60%),
+    linear-gradient(180deg, var(--navy) 0%, #060920 100%);
+  position: relative;
+  overflow: hidden;
+}
+
+/* Decorative diagonal lines */
+.hero__lines {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 0;
+}
+.hero__lines::before,
+.hero__lines::after {
+  content: '';
+  position: absolute;
+  background: linear-gradient(180deg, rgba(201, 168, 76, 0.08), transparent);
+}
+.hero__lines::before {
+  width: 1px;
+  height: 40%;
+  top: 0;
+  left: 18%;
+}
+.hero__lines::after {
+  width: 1px;
+  height: 55%;
+  top: 0;
+  right: 22%;
+}
+
+.hero__content { max-width: 860px; position: relative; z-index: 2; }
+
+.hero__badge {
+  display: inline-block;
+  font-family: var(--font-body);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--gold);
+  border: 1px solid rgba(201, 168, 76, 0.3);
+  padding: 8px 24px;
+  margin-bottom: 40px;
+  animation: fadeDown 1s 0.2s both cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.hero__heading {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(2.8rem, 7vw, 5.5rem);
+  line-height: 1.05;
+  color: var(--white);
+  margin-bottom: 8px;
+  animation: fadeUp 1s 0.4s both cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.hero__heading em {
+  font-style: italic;
+  color: var(--gold);
+  display: block;
+  font-size: 1.1em;
+  margin-top: -4px;
+}
+
+.hero__sub {
+  font-family: var(--font-body);
+  font-size: clamp(1rem, 2.2vw, 1.2rem);
+  color: var(--text-light);
+  line-height: 1.7;
+  max-width: 620px;
+  margin: 28px auto 0;
+  animation: fadeUp 1s 0.6s both cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.hero__cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 48px;
+  animation: fadeUp 1s 0.8s both cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.hero__urgency {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  margin-top: 20px;
+  animation: fadeUp 1s 1s both cubic-bezier(0.16, 1, 0.3, 1);
+}
+.hero__urgency strong { color: var(--gold); font-weight: 600; }
+
+.hero__date-bar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 32px;
+  margin-top: 60px;
+  padding-top: 40px;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+  animation: fadeUp 1s 1.1s both cubic-bezier(0.16, 1, 0.3, 1);
+}
+.hero__date-item {
+  text-align: center;
+}
+.hero__date-item span:first-child {
+  display: block;
+  font-family: var(--font-body);
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin-bottom: 4px;
+}
+.hero__date-item span:last-child {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: var(--white);
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes fadeDown {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ═══════════════════════════════════════════
+   2. WHAT IS MB LIVE
+   ═══════════════════════════════════════════ */
+.what {
+  padding: 120px 0;
+  background:
+    radial-gradient(ellipse 60% 40% at 20% 80%, rgba(201, 168, 76, 0.04) 0%, transparent 70%),
+    var(--navy-mid);
+}
+
+.what__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: center;
+}
+
+.what__text p {
+  font-size: 1.05rem;
+  line-height: 1.8;
+  color: var(--text-light);
+  margin-bottom: 20px;
+}
+
+.what__visual {
+  position: relative;
+}
+
+.what__card {
+  background: linear-gradient(135deg, rgba(201, 168, 76, 0.08) 0%, rgba(201, 168, 76, 0.02) 100%);
+  border: 1px solid rgba(201, 168, 76, 0.15);
+  padding: 40px;
+}
+
+.what__card-number {
+  font-family: var(--font-display);
+  font-size: 3.5rem;
+  font-weight: 700;
+  color: var(--gold);
+  line-height: 1;
+  margin-bottom: 4px;
+}
+
+.what__card-label {
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin-bottom: 16px;
+}
+
+.what__card-desc {
+  font-size: 0.95rem;
+  color: var(--text-light);
+  line-height: 1.6;
+}
+
+.what__cards { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+
+/* ═══════════════════════════════════════════
+   3. WHO IS IT FOR
+   ═══════════════════════════════════════════ */
+.who {
+  padding: 120px 0;
+  background: var(--navy);
+  position: relative;
+}
+
+/* Angled gold accent line */
+.who::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent 10%, var(--gold) 50%, transparent 90%);
+  opacity: 0.2;
+}
+
+.who__intro {
+  text-align: center;
+  max-width: 700px;
+  margin: 0 auto 64px;
+}
+
+.who__intro p {
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  font-style: italic;
+  color: var(--text-light);
+  line-height: 1.6;
+}
+
+.who__pains {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.pain {
+  padding: 36px;
+  border-left: 3px solid var(--gold);
+  background: rgba(255, 255, 255, 0.02);
+  transition: background 0.3s ease;
+}
+.pain:hover {
+  background: rgba(201, 168, 76, 0.04);
+}
+
+.pain__icon {
+  font-size: 1.5rem;
+  margin-bottom: 16px;
+  display: block;
+  width: 48px;
+  height: 48px;
+  line-height: 48px;
+  text-align: center;
+  background: rgba(201, 168, 76, 0.08);
+  border: 1px solid rgba(201, 168, 76, 0.12);
+}
+
+.pain p {
+  font-size: 0.95rem;
+  line-height: 1.7;
+  color: var(--text-light);
+}
+
+.pain strong {
+  color: var(--white);
+  font-weight: 600;
+}
+
+/* ═══════════════════════════════════════════
+   4. WHAT YOU'LL EXPERIENCE
+   ═══════════════════════════════════════════ */
+.experience {
+  padding: 120px 0;
+  background:
+    radial-gradient(ellipse 60% 50% at 80% 20%, rgba(201, 168, 76, 0.05) 0%, transparent 70%),
+    var(--navy-mid);
+}
+
+.experience__grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0;
+  max-width: 960px;
+  margin: 0 auto;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.exp-card {
+  padding: 52px 44px;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  position: relative;
+  transition: all 0.4s ease;
+}
+.exp-card:hover {
+  background: rgba(201, 168, 76, 0.03);
+}
+
+.exp-card__number {
+  font-family: var(--font-display);
+  font-size: 4rem;
+  font-weight: 700;
+  color: rgba(201, 168, 76, 0.12);
+  position: absolute;
+  top: 20px;
+  right: 24px;
+  line-height: 1;
+}
+
+.exp-card h3 {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--gold);
+  margin-bottom: 14px;
+}
+
+.exp-card p {
+  font-size: 0.95rem;
+  line-height: 1.7;
+  color: var(--text-light);
+}
+
+/* ═══════════════════════════════════════════
+   5. ABOUT STÉPH & SHAY
+   ═══════════════════════════════════════════ */
+.about {
+  padding: 120px 0;
+  background: var(--navy);
+  position: relative;
+}
+
+.about__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  margin-top: 64px;
+}
+
+.about-card {
+  padding: 48px;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.03) 0%, rgba(255, 255, 255, 0.01) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  position: relative;
+  overflow: hidden;
+}
+
+.about-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--gold), transparent);
+}
+
+.about-card__photo {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  background: var(--navy-light);
+  border: 1px solid rgba(201, 168, 76, 0.15);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 32px;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  letter-spacing: 0.15em;
+}
+
+.about-card h3 {
+  font-family: var(--font-display);
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--white);
+  margin-bottom: 16px;
+}
+
+.about-card p {
+  font-size: 0.95rem;
+  line-height: 1.7;
+  color: var(--text-light);
+  margin-bottom: 16px;
+}
+
+.about-card__tag {
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: var(--gold);
+  margin-top: 8px;
+}
+
+/* ═══════════════════════════════════════════
+   6. TESTIMONIALS
+   ═══════════════════════════════════════════ */
+.testimonials {
+  padding: 120px 0;
+  background:
+    radial-gradient(ellipse 40% 40% at 10% 50%, rgba(201, 168, 76, 0.04), transparent),
+    var(--navy-mid);
+}
+
+.testimonials__heading {
+  text-align: center;
+  margin-bottom: 72px;
+}
+
+.testimonials__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-bottom: 24px;
+}
+
+.test-card {
+  padding: 40px 32px;
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  display: flex;
+  flex-direction: column;
+  transition: border-color 0.3s ease;
+}
+.test-card:hover {
+  border-color: rgba(201, 168, 76, 0.2);
+}
+
+.test-card__quote-mark {
+  font-family: var(--font-display);
+  font-size: 3.5rem;
+  color: var(--gold);
+  line-height: 1;
+  margin-bottom: 8px;
+}
+
+.test-card blockquote {
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  font-style: italic;
+  line-height: 1.65;
+  color: var(--text-light);
+  flex: 1;
+  margin-bottom: 24px;
+}
+
+.test-card__author {
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+  padding-top: 16px;
+}
+.test-card__author strong {
+  display: block;
+  color: var(--white);
+  font-size: 0.95rem;
+  margin-bottom: 2px;
+}
+.test-card__author span {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+/* Featured testimonial (Sabeena — spans 2 cols) */
+.test-card--featured {
+  grid-column: span 2;
+  background: linear-gradient(135deg, rgba(201, 168, 76, 0.06) 0%, rgba(201, 168, 76, 0.01) 100%);
+  border-color: rgba(201, 168, 76, 0.15);
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 32px;
+  align-items: center;
+}
+.test-card--featured .test-card__quote-mark {
+  font-size: 5rem;
+  align-self: start;
+}
+
+/* ═══════════════════════════════════════════
+   7. PRICING / URGENCY
+   ═══════════════════════════════════════════ */
+.pricing {
+  padding: 120px 0;
+  background: var(--navy);
+  text-align: center;
+  position: relative;
+}
+
+.pricing::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 60%;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--gold), transparent);
+  opacity: 0.15;
+}
+
+.pricing__box {
+  max-width: 640px;
+  margin: 48px auto 0;
+  padding: 56px 48px;
+  border: 2px solid rgba(201, 168, 76, 0.25);
+  background: linear-gradient(180deg, rgba(201, 168, 76, 0.04) 0%, transparent 100%);
+  position: relative;
+}
+
+.pricing__box::before {
+  content: 'EARLY BIRD';
+  position: absolute;
+  top: -12px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--gold);
+  color: var(--navy);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  padding: 4px 20px;
+}
+
+.pricing__deadline {
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  color: var(--text-light);
+  margin-bottom: 32px;
+}
+.pricing__deadline strong { color: var(--gold); }
+
+.pricing__dates {
+  font-family: var(--font-body);
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  margin-top: 24px;
+}
+
+/* Countdown */
+.countdown {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-bottom: 40px;
+}
+.countdown__block {
+  text-align: center;
+}
+.countdown__number {
+  font-family: var(--font-display);
+  font-size: 2.8rem;
+  font-weight: 700;
+  color: var(--gold);
+  line-height: 1;
+}
+.countdown__label {
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin-top: 4px;
+}
+
+/* ═══════════════════════════════════════════
+   8. FAQ
+   ═══════════════════════════════════════════ */
+.faq {
+  padding: 120px 0;
+  background: var(--navy-mid);
+}
+
+.faq__list {
+  max-width: 740px;
+  margin: 48px auto 0;
+}
+
+.faq__item {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+  padding: 28px 0;
+  cursor: pointer;
+}
+
+.faq__question {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: var(--white);
+  transition: color 0.2s ease;
+}
+.faq__item:hover .faq__question { color: var(--gold); }
+
+.faq__icon {
+  width: 28px;
+  height: 28px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  font-size: 1.1rem;
+  color: var(--gold);
+  transition: transform 0.3s ease;
+}
+.faq__item.open .faq__icon { transform: rotate(45deg); }
+
+.faq__answer {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.4s cubic-bezier(0.4, 0, 0.2, 1),
+              padding 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.faq__item.open .faq__answer { max-height: 300px; }
+
+.faq__answer p {
+  padding-top: 20px;
+  font-size: 0.95rem;
+  line-height: 1.7;
+  color: var(--text-light);
+}
+
+/* ═══════════════════════════════════════════
+   9. FINAL CTA
+   ═══════════════════════════════════════════ */
+.final-cta {
+  padding: 140px 0;
+  text-align: center;
+  background:
+    radial-gradient(ellipse 70% 60% at 50% 50%, rgba(201, 168, 76, 0.08) 0%, transparent 70%),
+    var(--navy);
+  position: relative;
+}
+
+.final-cta__heading {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(2.4rem, 6vw, 4.2rem);
+  line-height: 1.1;
+  margin-bottom: 24px;
+}
+
+.final-cta__heading em {
+  font-style: italic;
+  color: var(--gold);
+}
+
+.final-cta p {
+  font-size: 1.05rem;
+  line-height: 1.7;
+  color: var(--text-light);
+  max-width: 560px;
+  margin: 0 auto 48px;
+}
+
+.final-cta__sig {
+  margin-top: 40px;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+/* ═══════════════════════════════════════════
+   FOOTER
+   ═══════════════════════════════════════════ */
+.footer {
+  padding: 48px 0;
+  text-align: center;
+  background: #040714;
+  border-top: 1px solid rgba(255, 255, 255, 0.04);
+}
+.footer__logo {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1rem;
+  letter-spacing: 0.08em;
+  margin-bottom: 8px;
+}
+.footer__logo b { color: var(--gold); }
+.footer p {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  margin-top: 4px;
+}
+
+/* ═══════════════════════════════════════════
+   RESPONSIVE
+   ═══════════════════════════════════════════ */
+@media (max-width: 900px) {
+  .what__grid { grid-template-columns: 1fr; gap: 48px; }
+  .about__grid { grid-template-columns: 1fr; gap: 32px; }
+  .testimonials__grid { grid-template-columns: 1fr; }
+  .test-card--featured { grid-column: span 1; grid-template-columns: 1fr; }
+  .experience__grid { grid-template-columns: 1fr; }
+  .who__pains { grid-template-columns: 1fr; }
+  .pricing__box { margin-left: 16px; margin-right: 16px; padding: 40px 28px; }
+}
+
+@media (max-width: 600px) {
+  .hero { padding: 120px 20px 60px; min-height: auto; }
+  .hero__heading { font-size: 2.4rem; }
+  .hero__date-bar { gap: 20px; }
+  .what, .who, .experience, .about, .testimonials, .pricing, .faq, .final-cta { padding: 80px 0; }
+  .about-card { padding: 32px; }
+  .exp-card { padding: 36px 28px; }
+  .countdown__number { font-size: 2rem; }
+  .what__cards { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+
+<!-- ═══════════ NAV ═══════════ -->
+<nav class="nav" id="nav">
+  <div class="nav__inner">
+    <div class="nav__logo">MINDPOWER <b>BREAKTHROUGH</b></div>
+    <a href="https://mindpower-breakthrough.com" target="_blank" class="nav__cta">Reserve My Spot</a>
+  </div>
+</nav>
+
+<!-- ═══════════ 1. HERO ═══════════ -->
+<section class="hero grain">
+  <div class="hero__lines"></div>
+  <div class="hero__content">
+    <div class="hero__badge">3-Day Transformational Experience</div>
+    <h1 class="hero__heading">
+      Break the Invisible Barriers
+      <em>Holding You Back</em>
+    </h1>
+    <p class="hero__sub">
+      You've done everything right — the strategies, the hustle, the discipline.
+      But something invisible keeps pulling you back. At MB LIVE, we call them
+      <strong style="color: var(--gold);">Running Parachutes</strong> — and in 3 days,
+      you'll cut them loose forever.
+    </p>
+    <div class="hero__cta-row">
+      <a href="https://mindpower-breakthrough.com" target="_blank" class="cta"><span>Reserve My Spot</span></a>
+      <a href="#what" class="cta cta--outline"><span>Learn More</span></a>
+    </div>
+    <p class="hero__urgency"><strong>Early bird closes May 2</strong> &mdash; limited seats available</p>
+    <div class="hero__date-bar">
+      <div class="hero__date-item">
+        <span>When</span>
+        <span>June 4&ndash;6, 2026</span>
+      </div>
+      <div class="hero__date-item">
+        <span>Where</span>
+        <span>Location TBA</span>
+      </div>
+      <div class="hero__date-item">
+        <span>Hosted by</span>
+        <span>Stéph &amp; Shay</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ 2. WHAT IS MB LIVE ═══════════ -->
+<section class="what grain" id="what">
+  <div class="container">
+    <div class="what__grid">
+      <div class="what__text reveal">
+        <div class="section-label">The Experience</div>
+        <h2 class="section-heading">What Is Mindpower Breakthrough LIVE?</h2>
+        <p>
+          This is not a seminar. Not a rah-rah motivation weekend. MB LIVE is a
+          <strong style="color: var(--white);">3-day deep-dive</strong> into the mental
+          architecture that determines whether you perform at your ceiling — or far below it.
+        </p>
+        <p>
+          Led by Stéph &amp; Shay, you'll identify and dismantle the unconscious patterns —
+          the Running Parachutes — that create self-sabotage, inconsistency, and burnout.
+          You'll leave with a rewired mindset and the tools to sustain it long after the event ends.
+        </p>
+        <p>
+          This is where high-achievers stop <em>coping</em> with their mental blocks
+          and start <strong style="color: var(--white);">operating at Cause</strong>.
+        </p>
+      </div>
+      <div class="what__visual reveal reveal-delay-2">
+        <div class="what__cards">
+          <div class="what__card">
+            <div class="what__card-number">3</div>
+            <div class="what__card-label">Days</div>
+            <div class="what__card-desc">Intensive, immersive transformation — not surface-level tactics</div>
+          </div>
+          <div class="what__card">
+            <div class="what__card-number">1</div>
+            <div class="what__card-label">Mission</div>
+            <div class="what__card-desc">Cut the Running Parachutes dragging your performance down</div>
+          </div>
+          <div class="what__card">
+            <div class="what__card-number">&infin;</div>
+            <div class="what__card-label">Impact</div>
+            <div class="what__card-desc">Permanent shifts — not a temporary motivational high</div>
+          </div>
+          <div class="what__card">
+            <div class="what__card-number">You</div>
+            <div class="what__card-label">At Cause</div>
+            <div class="what__card-desc">Leave as the person who creates results, not reacts to circumstances</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ 3. WHO IS IT FOR ═══════════ -->
+<section class="who grain" id="who">
+  <div class="container">
+    <div class="who__intro reveal">
+      <div class="section-label" style="text-align:center;">Is This You?</div>
+      <h2 class="section-heading" style="text-align:center;">You've Done Everything Right.<br>So Why Does It Still Feel Like Something's Missing?</h2>
+      <p>
+        MB LIVE is for the person who knows they're capable of more — and is tired of not accessing it.
+      </p>
+    </div>
+
+    <div class="who__pains">
+      <div class="pain reveal">
+        <div class="pain__icon">&#9670;</div>
+        <p><strong>You hit a ceiling you can't explain.</strong> The skills are there. The work ethic is there. But your results plateau and you can't figure out why.</p>
+      </div>
+      <div class="pain reveal reveal-delay-1">
+        <div class="pain__icon">&#9670;</div>
+        <p><strong>You perform under pressure — until you don't.</strong> Great months followed by inexplicable slumps. You're tired of the emotional rollercoaster.</p>
+      </div>
+      <div class="pain reveal reveal-delay-2">
+        <div class="pain__icon">&#9670;</div>
+        <p><strong>You've read the books. Done the courses. Nothing sticks.</strong> Every program gives you a temporary boost that fades in weeks. You're looking for permanent change.</p>
+      </div>
+      <div class="pain reveal reveal-delay-3">
+        <div class="pain__icon">&#9670;</div>
+        <p><strong>You're successful — but not fulfilled.</strong> On paper, everything looks right. Inside, you know there's a version of you that hasn't shown up yet.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ 4. WHAT YOU'LL EXPERIENCE ═══════════ -->
+<section class="experience grain" id="experience">
+  <div class="container">
+    <div style="text-align:center; margin-bottom: 64px;" class="reveal">
+      <div class="section-label">The Transformation</div>
+      <h2 class="section-heading">What You'll Walk Away With</h2>
+    </div>
+
+    <div class="experience__grid">
+      <div class="exp-card reveal">
+        <div class="exp-card__number">01</div>
+        <h3>Unshakeable Mental Clarity</h3>
+        <p>Identify the exact unconscious patterns — the Running Parachutes — that have been silently sabotaging your performance, relationships, and decisions. Then dismantle them. Permanently.</p>
+      </div>
+      <div class="exp-card reveal reveal-delay-1">
+        <div class="exp-card__number">02</div>
+        <h3>Consistent Peak Performance</h3>
+        <p>Stop riding the emotional rollercoaster. Build the mental infrastructure to perform at your best every day — not just on the days when you "feel like it."</p>
+      </div>
+      <div class="exp-card reveal reveal-delay-2">
+        <div class="exp-card__number">03</div>
+        <h3>Living at Cause</h3>
+        <p>Shift from reacting to circumstances to creating them. You'll leave MB LIVE operating from a fundamentally different place — as someone who is at Cause in every area of life.</p>
+      </div>
+      <div class="exp-card reveal reveal-delay-3">
+        <div class="exp-card__number">04</div>
+        <h3>A Community That Elevates</h3>
+        <p>You'll be in the room with other high-achievers who refuse to settle. The connections, accountability, and shared energy from this experience last far beyond the 3 days.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ 5. ABOUT STÉPH & SHAY ═══════════ -->
+<section class="about grain" id="about">
+  <div class="container">
+    <div style="text-align:center;" class="reveal">
+      <div class="section-label">Your Guides</div>
+      <h2 class="section-heading">Meet Stéph &amp; Shay</h2>
+    </div>
+
+    <div class="about__grid">
+      <div class="about-card reveal">
+        <div class="about-card__photo">[PHOTO — STÉPH]</div>
+        <h3>Stéph</h3>
+        <p>
+          First in his family born in America. Lost both parents by 16. Built his first business as a teenager. From that crucible, he forged his life's mission: making people resilient.
+        </p>
+        <p>
+          Today, Stéph is a Wall Street Journal Bestselling Author and Mindpower Coach who has worked with over 500 teams across North America. He's direct, bold, and unapologetically honest — because the truth is where the breakthrough lives.
+        </p>
+        <div class="about-card__tag">#BeResilient</div>
+      </div>
+
+      <div class="about-card reveal reveal-delay-2">
+        <div class="about-card__photo">[PHOTO — SHAY]</div>
+        <h3>Shay</h3>
+        <p>
+          Grew up never feeling enough. Transformed her life through coaching — from lost, to fitness model, to helping thousands find their breakthrough. What makes Shay different is she's been in the dark. She knows the way out.
+        </p>
+        <p>
+          Co-author, speaker, and the warmth at the center of the Mindpower methodology. Shay is the reason Members feel safe enough to do the deep work — and brave enough to never go back.
+        </p>
+        <div class="about-card__tag">~Shay #BeResilient</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ 6. TESTIMONIALS ═══════════ -->
+<section class="testimonials grain" id="testimonials">
+  <div class="container">
+    <div class="testimonials__heading reveal">
+      <div class="section-label">Member Stories</div>
+      <h2 class="section-heading">Don't Take Our Word for It</h2>
+    </div>
+
+    <div class="testimonials__grid">
+      <!-- Joyce -->
+      <div class="test-card reveal">
+        <div class="test-card__quote-mark">&ldquo;</div>
+        <blockquote>Mindpower Breakthrough has completely transformed the way I think, lead, and show up in every area of my life. This isn't a program — it's a before and after.</blockquote>
+        <div class="test-card__author">
+          <strong>Joyce Robertson</strong>
+        </div>
+      </div>
+
+      <!-- Sabeena (featured) -->
+      <div class="test-card test-card--featured reveal reveal-delay-1">
+        <div class="test-card__quote-mark">&ldquo;</div>
+        <div>
+          <blockquote>I've attended Mindpower Breakthrough three times. Not because I had to — because each time, I access a deeper level of myself I didn't know existed. Every single time, I leave a different person. That's why I keep coming back.</blockquote>
+          <div class="test-card__author">
+            <strong>Sabeena Bubber</strong>
+            <span>3x MB LIVE Member</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- AJ -->
+      <div class="test-card reveal">
+        <div class="test-card__quote-mark">&ldquo;</div>
+        <blockquote>I came to Mindpower Breakthrough and it changed the trajectory of my career. I went on to become a Master Coach. The tools you get in that room are unlike anything else in the industry.</blockquote>
+        <div class="test-card__author">
+          <strong>AJ Adams</strong>
+          <span>Master Coach</span>
+        </div>
+      </div>
+
+      <!-- Bianca -->
+      <div class="test-card reveal reveal-delay-1">
+        <div class="test-card__quote-mark">&ldquo;</div>
+        <blockquote>I went in skeptical. Three days later, the way I handled pressure was completely different. We had our best quarter in company history the following month. The shift is real.</blockquote>
+        <div class="test-card__author">
+          <strong>Bianca Paoli</strong>
+        </div>
+      </div>
+
+      <!-- Jennifer -->
+      <div class="test-card reveal reveal-delay-2">
+        <div class="test-card__quote-mark">&ldquo;</div>
+        <blockquote>The difference between Mindpower and everything else is permanence. Other trainings gave us a boost for two weeks. This changed the operating system. Eight months later, the shift is still there.</blockquote>
+        <div class="test-card__author">
+          <strong>Jennifer Hansen</strong>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ 7. PRICING / URGENCY ═══════════ -->
+<section class="pricing grain" id="pricing">
+  <div class="container">
+    <div class="reveal">
+      <div class="section-label">Secure Your Seat</div>
+      <h2 class="section-heading">Your Next Level Is 3 Days Away</h2>
+    </div>
+
+    <div class="pricing__box reveal reveal-delay-1">
+      <div class="countdown" id="countdown">
+        <div class="countdown__block">
+          <div class="countdown__number" id="cd-days">--</div>
+          <div class="countdown__label">Days</div>
+        </div>
+        <div class="countdown__block">
+          <div class="countdown__number" id="cd-hours">--</div>
+          <div class="countdown__label">Hours</div>
+        </div>
+        <div class="countdown__block">
+          <div class="countdown__number" id="cd-mins">--</div>
+          <div class="countdown__label">Minutes</div>
+        </div>
+        <div class="countdown__block">
+          <div class="countdown__number" id="cd-secs">--</div>
+          <div class="countdown__label">Seconds</div>
+        </div>
+      </div>
+
+      <p class="pricing__deadline">
+        <strong>Early bird pricing closes May 2, 2026.</strong><br>
+        Enrollment closes May 28. After that, the doors shut.
+      </p>
+
+      <a href="https://mindpower-breakthrough.com" target="_blank" class="cta" style="width:100%; text-align:center;">
+        <span>Reserve My Spot Now</span>
+      </a>
+
+      <p class="pricing__dates">June 4&ndash;6, 2026 &bull; Location TBA &bull; Limited Capacity</p>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ 8. FAQ ═══════════ -->
+<section class="faq grain" id="faq">
+  <div class="container">
+    <div style="text-align:center;" class="reveal">
+      <div class="section-label">Questions</div>
+      <h2 class="section-heading">Frequently Asked Questions</h2>
+    </div>
+
+    <div class="faq__list">
+      <div class="faq__item reveal">
+        <div class="faq__question">
+          What exactly happens during the 3 days?
+          <div class="faq__icon">+</div>
+        </div>
+        <div class="faq__answer">
+          <p>MB LIVE is a fully immersive experience. Over three days, Stéph & Shay guide you through deep coaching sessions, breakthrough exercises, and mental reprogramming work designed to identify and dismantle the Running Parachutes holding you back. It's intense, it's real, and it produces permanent shifts — not temporary motivation.</p>
+        </div>
+      </div>
+
+      <div class="faq__item reveal reveal-delay-1">
+        <div class="faq__question">
+          I've been to other seminars and nothing stuck. How is this different?
+          <div class="faq__icon">+</div>
+        </div>
+        <div class="faq__answer">
+          <p>Most programs change what you do. Mindpower changes how you think. The difference is permanence. We work at the identity level — the unconscious patterns that drive your behaviour. When you shift those, you don't need willpower or reminders. The change sustains itself because it happens at the root, not the surface.</p>
+        </div>
+      </div>
+
+      <div class="faq__item reveal reveal-delay-2">
+        <div class="faq__question">
+          Who is this for? Do I need to be in a specific industry?
+          <div class="faq__icon">+</div>
+        </div>
+        <div class="faq__answer">
+          <p>MB LIVE is for high-achievers across all industries — entrepreneurs, sales professionals, leaders, creatives, and anyone who knows they're capable of more. If you feel stuck despite doing "everything right," this was built for you. Our Members come from mortgage, real estate, insurance, network marketing, tech, and beyond.</p>
+        </div>
+      </div>
+
+      <div class="faq__item reveal reveal-delay-3">
+        <div class="faq__question">
+          What if I can't make it to the event? Will there be a virtual option?
+          <div class="faq__icon">+</div>
+        </div>
+        <div class="faq__answer">
+          <p>MB LIVE is an in-person only experience. The breakthroughs that happen in the room — the energy, the connection, the immersion — cannot be replicated through a screen. This is by design. If you're serious about transformation, be in the room.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ 9. FINAL CTA ═══════════ -->
+<section class="final-cta grain">
+  <div class="container--narrow">
+    <div class="reveal">
+      <h2 class="final-cta__heading">
+        The Only Thing Between You<br>and Your Next Level Is <em>a Decision</em>
+      </h2>
+      <p>
+        You already know something needs to shift. You've felt it. The question isn't whether you're ready — it's whether you'll act on it. The room is filling. Your seat is waiting.
+      </p>
+      <a href="https://mindpower-breakthrough.com" target="_blank" class="cta"><span>Reserve My Spot</span></a>
+      <div class="final-cta__sig">~Stéph & Shay &nbsp;|&nbsp; #BeResilient</div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ FOOTER ═══════════ -->
+<footer class="footer">
+  <div class="footer__logo">MINDPOWER <b>BREAKTHROUGH</b> LIVE</div>
+  <p>June 4&ndash;6, 2026 &bull; Location TBA</p>
+  <p style="margin-top: 12px;">&copy; 2026 Stéph &amp; Shay. All rights reserved.</p>
+</footer>
+
+<!-- ═══════════ JS ═══════════ -->
+<script>
+/* ── Sticky nav ── */
+const nav = document.getElementById('nav');
+window.addEventListener('scroll', () => {
+  nav.classList.toggle('scrolled', window.scrollY > 60);
+}, { passive: true });
+
+/* ── Scroll reveal ── */
+const reveals = document.querySelectorAll('.reveal');
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('visible');
+      observer.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.15, rootMargin: '0px 0px -40px 0px' });
+reveals.forEach(el => observer.observe(el));
+
+/* ── FAQ accordion ── */
+document.querySelectorAll('.faq__item').forEach(item => {
+  item.addEventListener('click', () => {
+    const wasOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq__item.open').forEach(i => i.classList.remove('open'));
+    if (!wasOpen) item.classList.add('open');
+  });
+});
+
+/* ── Countdown to May 2, 2026 (early bird deadline) ── */
+function updateCountdown() {
+  const deadline = new Date('2026-05-02T23:59:59').getTime();
+  const now = Date.now();
+  const diff = deadline - now;
+
+  if (diff <= 0) {
+    document.getElementById('cd-days').textContent = '0';
+    document.getElementById('cd-hours').textContent = '0';
+    document.getElementById('cd-mins').textContent = '0';
+    document.getElementById('cd-secs').textContent = '0';
+    return;
+  }
+
+  const d = Math.floor(diff / 86400000);
+  const h = Math.floor((diff % 86400000) / 3600000);
+  const m = Math.floor((diff % 3600000) / 60000);
+  const s = Math.floor((diff % 60000) / 1000);
+
+  document.getElementById('cd-days').textContent = d;
+  document.getElementById('cd-hours').textContent = h;
+  document.getElementById('cd-mins').textContent = m;
+  document.getElementById('cd-secs').textContent = s;
+}
+updateCountdown();
+setInterval(updateCountdown, 1000);
+
+/* ── Smooth scroll for internal links ── */
+document.querySelectorAll('a[href^="#"]').forEach(a => {
+  a.addEventListener('click', e => {
+    e.preventDefault();
+    const target = document.querySelector(a.getAttribute('href'));
+    if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  });
+});
+</script>
+
+</body>
+</html>
